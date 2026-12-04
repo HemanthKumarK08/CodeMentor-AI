@@ -1,0 +1,1248 @@
+{
+  "timestamp": "2026-11-19T13:18:48Z",
+  "environment": {
+    "platform": "macOS Apple Silicon M4",
+    "python": "3.11.15",
+    "cpu_cores": 10,
+    "total_memory_gb": 16.0
+  },
+  "benchmarks": {
+    "zip_ingestion": [
+      {
+        "dataset": "Small",
+        "file_count": 15,
+        "size_kb": 3.62,
+        "validation_ms": {
+          "avg": 0.025,
+          "median": 0.024,
+          "p90": 0.029,
+          "p95": 0.029,
+          "p99": 0.029,
+          "min": 0.022,
+          "max": 0.029
+        },
+        "extraction_ms": {
+          "avg": 2.249,
+          "median": 2.215,
+          "p90": 2.631,
+          "p95": 2.631,
+          "p99": 2.631,
+          "min": 2.002,
+          "max": 2.631
+        },
+        "scanning_ms": {
+          "avg": 1.015,
+          "median": 1.004,
+          "p90": 1.09,
+          "p95": 1.09,
+          "p99": 1.09,
+          "min": 0.962,
+          "max": 1.09
+        },
+        "ast_indexing_sample_ms": {
+          "avg": 0.698,
+          "median": 0.589,
+          "p90": 1.116,
+          "p95": 1.116,
+          "p99": 1.116,
+          "min": 0.562,
+          "max": 1.116
+        },
+        "total_pipeline_ms": {
+          "avg": 3.988,
+          "median": 3.788,
+          "p90": 4.86,
+          "p95": 4.86,
+          "p99": 4.86,
+          "min": 3.578,
+          "max": 4.86
+        },
+        "peak_mem_mb": 0.54,
+        "peak_cpu_pct": 34.7
+      },
+      {
+        "dataset": "Medium",
+        "file_count": 60,
+        "size_kb": 18.07,
+        "validation_ms": {
+          "avg": 0.024,
+          "median": 0.025,
+          "p90": 0.027,
+          "p95": 0.027,
+          "p99": 0.027,
+          "min": 0.018,
+          "max": 0.027
+        },
+        "extraction_ms": {
+          "avg": 7.266,
+          "median": 7.389,
+          "p90": 8.21,
+          "p95": 8.21,
+          "p99": 8.21,
+          "min": 6.621,
+          "max": 8.21
+        },
+        "scanning_ms": {
+          "avg": 4.021,
+          "median": 3.783,
+          "p90": 4.862,
+          "p95": 4.862,
+          "p99": 4.862,
+          "min": 3.738,
+          "max": 4.862
+        },
+        "ast_indexing_sample_ms": {
+          "avg": 0.972,
+          "median": 0.971,
+          "p90": 0.996,
+          "p95": 0.996,
+          "p99": 0.996,
+          "min": 0.95,
+          "max": 0.996
+        },
+        "total_pipeline_ms": {
+          "avg": 12.283,
+          "median": 12.165,
+          "p90": 13.266,
+          "p95": 13.266,
+          "p99": 13.266,
+          "min": 11.418,
+          "max": 13.266
+        },
+        "peak_mem_mb": 0.05,
+        "peak_cpu_pct": 0.0
+      },
+      {
+        "dataset": "Large",
+        "file_count": 250,
+        "size_kb": 96.13,
+        "validation_ms": {
+          "avg": 0.036,
+          "median": 0.029,
+          "p90": 0.076,
+          "p95": 0.076,
+          "p99": 0.076,
+          "min": 0.016,
+          "max": 0.076
+        },
+        "extraction_ms": {
+          "avg": 29.202,
+          "median": 29.133,
+          "p90": 30.237,
+          "p95": 30.237,
+          "p99": 30.237,
+          "min": 27.979,
+          "max": 30.237
+        },
+        "scanning_ms": {
+          "avg": 15.651,
+          "median": 15.37,
+          "p90": 16.398,
+          "p95": 16.398,
+          "p99": 16.398,
+          "min": 15.326,
+          "max": 16.398
+        },
+        "ast_indexing_sample_ms": {
+          "avg": 1.563,
+          "median": 1.564,
+          "p90": 1.598,
+          "p95": 1.598,
+          "p99": 1.598,
+          "min": 1.537,
+          "max": 1.598
+        },
+        "total_pipeline_ms": {
+          "avg": 46.452,
+          "median": 46.176,
+          "p90": 48.222,
+          "p95": 48.222,
+          "p99": 48.222,
+          "min": 44.873,
+          "max": 48.222
+        },
+        "peak_mem_mb": 0.09,
+        "peak_cpu_pct": 0.0
+      },
+      {
+        "dataset": "Stress",
+        "file_count": 550,
+        "size_kb": 264.45,
+        "validation_ms": {
+          "avg": 0.031,
+          "median": 0.032,
+          "p90": 0.034,
+          "p95": 0.034,
+          "p99": 0.034,
+          "min": 0.025,
+          "max": 0.034
+        },
+        "extraction_ms": {
+          "avg": 61.78,
+          "median": 61.995,
+          "p90": 63.463,
+          "p95": 63.463,
+          "p99": 63.463,
+          "min": 59.976,
+          "max": 63.463
+        },
+        "scanning_ms": {
+          "avg": 34.829,
+          "median": 34.864,
+          "p90": 35.035,
+          "p95": 35.035,
+          "p99": 35.035,
+          "min": 34.58,
+          "max": 35.035
+        },
+        "ast_indexing_sample_ms": {
+          "avg": 2.165,
+          "median": 2.168,
+          "p90": 2.201,
+          "p95": 2.201,
+          "p99": 2.201,
+          "min": 2.13,
+          "max": 2.201
+        },
+        "total_pipeline_ms": {
+          "avg": 98.805,
+          "median": 99.144,
+          "p90": 100.659,
+          "p95": 100.659,
+          "p99": 100.659,
+          "min": 96.931,
+          "max": 100.659
+        },
+        "peak_mem_mb": 0.14,
+        "peak_cpu_pct": 0.0
+      }
+    ],
+    "ast_parsing": [
+      {
+        "language": "python",
+        "size_category": "Small (~50 lines)",
+        "code_bytes": 1639,
+        "symbols_extracted": 10,
+        "latency_ms": {
+          "avg": 0.146,
+          "median": 0.143,
+          "p90": 0.147,
+          "p95": 0.179,
+          "p99": 0.18,
+          "min": 0.138,
+          "max": 0.18
+        },
+        "throughput_files_sec": 6849.3,
+        "throughput_symbols_sec": 68493.2
+      },
+      {
+        "language": "python",
+        "size_category": "Medium (~250 lines)",
+        "code_bytes": 8239,
+        "symbols_extracted": 50,
+        "latency_ms": {
+          "avg": 0.686,
+          "median": 0.686,
+          "p90": 0.694,
+          "p95": 0.704,
+          "p99": 0.709,
+          "min": 0.668,
+          "max": 0.709
+        },
+        "throughput_files_sec": 1457.7,
+        "throughput_symbols_sec": 72886.3
+      },
+      {
+        "language": "python",
+        "size_category": "Large (~1000 lines)",
+        "code_bytes": 33089,
+        "symbols_extracted": 200,
+        "latency_ms": {
+          "avg": 2.721,
+          "median": 2.693,
+          "p90": 2.739,
+          "p95": 2.847,
+          "p99": 3.019,
+          "min": 2.666,
+          "max": 3.019
+        },
+        "throughput_files_sec": 367.5,
+        "throughput_symbols_sec": 73502.4
+      },
+      {
+        "language": "javascript",
+        "size_category": "Small (~50 lines)",
+        "code_bytes": 1669,
+        "symbols_extracted": 10,
+        "latency_ms": {
+          "avg": 0.107,
+          "median": 0.102,
+          "p90": 0.103,
+          "p95": 0.106,
+          "p99": 0.219,
+          "min": 0.099,
+          "max": 0.219
+        },
+        "throughput_files_sec": 9345.8,
+        "throughput_symbols_sec": 93457.9
+      },
+      {
+        "language": "javascript",
+        "size_category": "Medium (~250 lines)",
+        "code_bytes": 8389,
+        "symbols_extracted": 50,
+        "latency_ms": {
+          "avg": 0.497,
+          "median": 0.491,
+          "p90": 0.495,
+          "p95": 0.55,
+          "p99": 0.563,
+          "min": 0.487,
+          "max": 0.563
+        },
+        "throughput_files_sec": 2012.1,
+        "throughput_symbols_sec": 100603.6
+      },
+      {
+        "language": "javascript",
+        "size_category": "Large (~1000 lines)",
+        "code_bytes": 33689,
+        "symbols_extracted": 200,
+        "latency_ms": {
+          "avg": 1.981,
+          "median": 1.957,
+          "p90": 2.01,
+          "p95": 2.034,
+          "p99": 2.237,
+          "min": 1.927,
+          "max": 2.237
+        },
+        "throughput_files_sec": 504.8,
+        "throughput_symbols_sec": 100959.1
+      },
+      {
+        "language": "typescript",
+        "size_category": "Small (~50 lines)",
+        "code_bytes": 1579,
+        "symbols_extracted": 20,
+        "latency_ms": {
+          "avg": 0.142,
+          "median": 0.131,
+          "p90": 0.139,
+          "p95": 0.195,
+          "p99": 0.284,
+          "min": 0.129,
+          "max": 0.284
+        },
+        "throughput_files_sec": 7042.3,
+        "throughput_symbols_sec": 140845.1
+      },
+      {
+        "language": "typescript",
+        "size_category": "Medium (~250 lines)",
+        "code_bytes": 8059,
+        "symbols_extracted": 100,
+        "latency_ms": {
+          "avg": 0.651,
+          "median": 0.64,
+          "p90": 0.696,
+          "p95": 0.712,
+          "p99": 0.713,
+          "min": 0.634,
+          "max": 0.713
+        },
+        "throughput_files_sec": 1536.1,
+        "throughput_symbols_sec": 153609.8
+      },
+      {
+        "language": "typescript",
+        "size_category": "Large (~1000 lines)",
+        "code_bytes": 32759,
+        "symbols_extracted": 400,
+        "latency_ms": {
+          "avg": 2.666,
+          "median": 2.587,
+          "p90": 2.762,
+          "p95": 3.19,
+          "p99": 3.347,
+          "min": 2.565,
+          "max": 3.347
+        },
+        "throughput_files_sec": 375.1,
+        "throughput_symbols_sec": 150037.5
+      },
+      {
+        "language": "java",
+        "size_category": "Small (~50 lines)",
+        "code_bytes": 1729,
+        "symbols_extracted": 30,
+        "latency_ms": {
+          "avg": 0.166,
+          "median": 0.158,
+          "p90": 0.163,
+          "p95": 0.219,
+          "p99": 0.257,
+          "min": 0.156,
+          "max": 0.257
+        },
+        "throughput_files_sec": 6024.1,
+        "throughput_symbols_sec": 180722.9
+      },
+      {
+        "language": "java",
+        "size_category": "Medium (~250 lines)",
+        "code_bytes": 8729,
+        "symbols_extracted": 150,
+        "latency_ms": {
+          "avg": 0.815,
+          "median": 0.803,
+          "p90": 0.824,
+          "p95": 0.829,
+          "p99": 1.003,
+          "min": 0.795,
+          "max": 1.003
+        },
+        "throughput_files_sec": 1227.0,
+        "throughput_symbols_sec": 184049.1
+      },
+      {
+        "language": "java",
+        "size_category": "Large (~1000 lines)",
+        "code_bytes": 35179,
+        "symbols_extracted": 600,
+        "latency_ms": {
+          "avg": 3.238,
+          "median": 3.184,
+          "p90": 3.362,
+          "p95": 3.38,
+          "p99": 3.388,
+          "min": 3.135,
+          "max": 3.388
+        },
+        "throughput_files_sec": 308.8,
+        "throughput_symbols_sec": 185299.6
+      },
+      {
+        "language": "sql",
+        "size_category": "Small (~50 lines)",
+        "code_bytes": 2119,
+        "symbols_extracted": 10,
+        "latency_ms": {
+          "avg": 0.101,
+          "median": 0.095,
+          "p90": 0.098,
+          "p95": 0.1,
+          "p99": 0.197,
+          "min": 0.095,
+          "max": 0.197
+        },
+        "throughput_files_sec": 9901.0,
+        "throughput_symbols_sec": 99009.9
+      },
+      {
+        "language": "sql",
+        "size_category": "Medium (~250 lines)",
+        "code_bytes": 10639,
+        "symbols_extracted": 50,
+        "latency_ms": {
+          "avg": 0.47,
+          "median": 0.467,
+          "p90": 0.477,
+          "p95": 0.484,
+          "p99": 0.486,
+          "min": 0.464,
+          "max": 0.486
+        },
+        "throughput_files_sec": 2127.7,
+        "throughput_symbols_sec": 106383.0
+      },
+      {
+        "language": "sql",
+        "size_category": "Large (~1000 lines)",
+        "code_bytes": 42689,
+        "symbols_extracted": 200,
+        "latency_ms": {
+          "avg": 1.92,
+          "median": 1.907,
+          "p90": 1.982,
+          "p95": 2.001,
+          "p99": 2.02,
+          "min": 1.881,
+          "max": 2.02
+        },
+        "throughput_files_sec": 520.8,
+        "throughput_symbols_sec": 104166.7
+      }
+    ],
+    "embedding_benchmark": {
+      "model_name": "all-MiniLM-L6-v2",
+      "device": "mps",
+      "dimensions": 384,
+      "model_access_latency_ms": 101.671,
+      "first_embedding_latency_ms": 1901.619,
+      "single_embedding_stats_ms": {
+        "avg": 4.753,
+        "median": 4.771,
+        "p90": 5.405,
+        "p95": 5.474,
+        "p99": 5.955,
+        "min": 3.506,
+        "max": 5.955
+      },
+      "batch_scaling": [
+        {
+          "batch_size": 1,
+          "latency_ms": {
+            "avg": 4.443,
+            "median": 4.682,
+            "p90": 4.904,
+            "p95": 5.011,
+            "p99": 5.011,
+            "min": 3.783,
+            "max": 5.011
+          },
+          "avg_ms_per_chunk": 4.443,
+          "throughput_chunks_sec": 225.1
+        },
+        {
+          "batch_size": 8,
+          "latency_ms": {
+            "avg": 8.522,
+            "median": 7.862,
+            "p90": 8.724,
+            "p95": 13.931,
+            "p99": 13.931,
+            "min": 7.243,
+            "max": 13.931
+          },
+          "avg_ms_per_chunk": 1.065,
+          "throughput_chunks_sec": 938.7
+        },
+        {
+          "batch_size": 16,
+          "latency_ms": {
+            "avg": 12.875,
+            "median": 12.621,
+            "p90": 13.66,
+            "p95": 17.005,
+            "p99": 17.005,
+            "min": 11.43,
+            "max": 17.005
+          },
+          "avg_ms_per_chunk": 0.805,
+          "throughput_chunks_sec": 1242.7
+        },
+        {
+          "batch_size": 32,
+          "latency_ms": {
+            "avg": 20.978,
+            "median": 20.591,
+            "p90": 20.832,
+            "p95": 25.568,
+            "p99": 25.568,
+            "min": 19.515,
+            "max": 25.568
+          },
+          "avg_ms_per_chunk": 0.656,
+          "throughput_chunks_sec": 1525.4
+        },
+        {
+          "batch_size": 64,
+          "latency_ms": {
+            "avg": 40.117,
+            "median": 40.087,
+            "p90": 41.018,
+            "p95": 41.301,
+            "p99": 41.301,
+            "min": 38.985,
+            "max": 41.301
+          },
+          "avg_ms_per_chunk": 0.627,
+          "throughput_chunks_sec": 1595.3
+        }
+      ]
+    },
+    "chromadb_retrieval": [
+      {
+        "corpus_size": 50,
+        "top_k": 5,
+        "latency_ms": {
+          "avg": 0.62,
+          "median": 0.532,
+          "p90": 0.578,
+          "p95": 0.599,
+          "p99": 3.051,
+          "min": 0.489,
+          "max": 3.051
+        },
+        "throughput_qps": 1612.9
+      },
+      {
+        "corpus_size": 50,
+        "top_k": 10,
+        "latency_ms": {
+          "avg": 0.859,
+          "median": 0.549,
+          "p90": 0.974,
+          "p95": 1.992,
+          "p99": 6.471,
+          "min": 0.51,
+          "max": 6.471
+        },
+        "throughput_qps": 1164.1
+      },
+      {
+        "corpus_size": 200,
+        "top_k": 5,
+        "latency_ms": {
+          "avg": 0.523,
+          "median": 0.512,
+          "p90": 0.549,
+          "p95": 0.585,
+          "p99": 0.737,
+          "min": 0.47,
+          "max": 0.737
+        },
+        "throughput_qps": 1912.0
+      },
+      {
+        "corpus_size": 200,
+        "top_k": 10,
+        "latency_ms": {
+          "avg": 0.606,
+          "median": 0.601,
+          "p90": 0.64,
+          "p95": 0.649,
+          "p99": 0.702,
+          "min": 0.573,
+          "max": 0.702
+        },
+        "throughput_qps": 1650.2
+      },
+      {
+        "corpus_size": 500,
+        "top_k": 5,
+        "latency_ms": {
+          "avg": 0.559,
+          "median": 0.538,
+          "p90": 0.614,
+          "p95": 0.658,
+          "p99": 0.945,
+          "min": 0.506,
+          "max": 0.945
+        },
+        "throughput_qps": 1788.9
+      },
+      {
+        "corpus_size": 500,
+        "top_k": 10,
+        "latency_ms": {
+          "avg": 0.623,
+          "median": 0.62,
+          "p90": 0.649,
+          "p95": 0.65,
+          "p99": 0.708,
+          "min": 0.588,
+          "max": 0.708
+        },
+        "throughput_qps": 1605.1
+      }
+    ],
+    "rag_stage_breakdown": [
+      {
+        "stage_key": "stage_1",
+        "stage_name": "1. User Question Validation & Normalization",
+        "avg_ms": 9.449,
+        "p95_ms": 13.421,
+        "min_ms": 4.94,
+        "max_ms": 16.034
+      },
+      {
+        "stage_key": "stage_2",
+        "stage_name": "2. Query Vector Embedding Generation",
+        "avg_ms": 8.34,
+        "p95_ms": 11.539,
+        "min_ms": 4.448,
+        "max_ms": 13.975
+      },
+      {
+        "stage_key": "stage_3",
+        "stage_name": "3. ChromaDB Vector Similarity Search",
+        "avg_ms": 1.249,
+        "p95_ms": 1.271,
+        "min_ms": 1.017,
+        "max_ms": 1.274
+      },
+      {
+        "stage_key": "stage_4",
+        "stage_name": "4. AST Symbol Correlation & Metadata Lookup",
+        "avg_ms": 0.006,
+        "p95_ms": 0.013,
+        "min_ms": 0.002,
+        "max_ms": 0.015
+      },
+      {
+        "stage_key": "stage_5",
+        "stage_name": "5. Context Window Package Assembly",
+        "avg_ms": 0.026,
+        "p95_ms": 0.054,
+        "min_ms": 0.009,
+        "max_ms": 0.078
+      },
+      {
+        "stage_key": "stage_6",
+        "stage_name": "6. Source Code Boundary Verification",
+        "avg_ms": 0.002,
+        "p95_ms": 0.003,
+        "min_ms": 0.001,
+        "max_ms": 0.003
+      },
+      {
+        "stage_key": "stage_7",
+        "stage_name": "7. Provider Attempt (Simulated/Bounded)",
+        "avg_ms": 14.796,
+        "p95_ms": 15.043,
+        "min_ms": 12.327,
+        "max_ms": 15.048
+      },
+      {
+        "stage_key": "stage_8",
+        "stage_name": "8. Deterministic AST Grounded Synthesis",
+        "avg_ms": 0.005,
+        "p95_ms": 0.01,
+        "min_ms": 0.001,
+        "max_ms": 0.01
+      },
+      {
+        "stage_key": "stage_9",
+        "stage_name": "9. Source Citation Verification",
+        "avg_ms": 0.075,
+        "p95_ms": 0.129,
+        "min_ms": 0.026,
+        "max_ms": 0.13
+      },
+      {
+        "stage_key": "stage_10",
+        "stage_name": "10. Response Serialization & Metadata Stamping",
+        "avg_ms": 0.023,
+        "p95_ms": 0.041,
+        "min_ms": 0.009,
+        "max_ms": 0.058
+      }
+    ],
+    "api_concurrency": [
+      {
+        "concurrency": 1,
+        "endpoint": "Root Health",
+        "total_requests": 20,
+        "successful": 20,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 735.2,
+        "latency_ms": {
+          "avg": 1.317,
+          "median": 0.944,
+          "p90": 1.24,
+          "p95": 1.562,
+          "p99": 7.375,
+          "min": 0.793,
+          "max": 7.375
+        }
+      },
+      {
+        "concurrency": 1,
+        "endpoint": "API Liveness",
+        "total_requests": 20,
+        "successful": 20,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 1121.0,
+        "latency_ms": {
+          "avg": 0.867,
+          "median": 0.853,
+          "p90": 0.883,
+          "p95": 0.907,
+          "p99": 1.156,
+          "min": 0.8,
+          "max": 1.156
+        }
+      },
+      {
+        "concurrency": 1,
+        "endpoint": "API Readiness",
+        "total_requests": 20,
+        "successful": 20,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 660.4,
+        "latency_ms": {
+          "avg": 1.489,
+          "median": 1.331,
+          "p90": 2.037,
+          "p95": 2.293,
+          "p99": 2.957,
+          "min": 1.14,
+          "max": 2.957
+        }
+      },
+      {
+        "concurrency": 5,
+        "endpoint": "Root Health",
+        "total_requests": 25,
+        "successful": 25,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 1657.3,
+        "latency_ms": {
+          "avg": 2.669,
+          "median": 2.804,
+          "p90": 3.479,
+          "p95": 3.48,
+          "p99": 3.687,
+          "min": 1.604,
+          "max": 3.687
+        }
+      },
+      {
+        "concurrency": 5,
+        "endpoint": "API Liveness",
+        "total_requests": 25,
+        "successful": 25,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 1716.4,
+        "latency_ms": {
+          "avg": 2.588,
+          "median": 2.555,
+          "p90": 3.1,
+          "p95": 3.743,
+          "p99": 3.79,
+          "min": 1.785,
+          "max": 3.79
+        }
+      },
+      {
+        "concurrency": 5,
+        "endpoint": "API Readiness",
+        "total_requests": 25,
+        "successful": 25,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 694.6,
+        "latency_ms": {
+          "avg": 5.764,
+          "median": 3.128,
+          "p90": 4.859,
+          "p95": 34.687,
+          "p99": 34.83,
+          "min": 1.893,
+          "max": 34.83
+        }
+      },
+      {
+        "concurrency": 10,
+        "endpoint": "Root Health",
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 1995.4,
+        "latency_ms": {
+          "avg": 4.253,
+          "median": 4.274,
+          "p90": 5.776,
+          "p95": 6.173,
+          "p99": 7.508,
+          "min": 2.645,
+          "max": 7.508
+        }
+      },
+      {
+        "concurrency": 10,
+        "endpoint": "API Liveness",
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 1888.7,
+        "latency_ms": {
+          "avg": 4.638,
+          "median": 4.89,
+          "p90": 5.938,
+          "p95": 6.468,
+          "p99": 7.148,
+          "min": 1.773,
+          "max": 7.148
+        }
+      },
+      {
+        "concurrency": 10,
+        "endpoint": "API Readiness",
+        "total_requests": 50,
+        "successful": 50,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 1197.5,
+        "latency_ms": {
+          "avg": 7.652,
+          "median": 6.514,
+          "p90": 9.132,
+          "p95": 19.88,
+          "p99": 21.759,
+          "min": 3.808,
+          "max": 21.759
+        }
+      },
+      {
+        "concurrency": 20,
+        "endpoint": "Root Health",
+        "total_requests": 100,
+        "successful": 100,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 2250.7,
+        "latency_ms": {
+          "avg": 7.067,
+          "median": 6.749,
+          "p90": 9.963,
+          "p95": 10.444,
+          "p99": 12.41,
+          "min": 3.191,
+          "max": 12.602
+        }
+      },
+      {
+        "concurrency": 20,
+        "endpoint": "API Liveness",
+        "total_requests": 100,
+        "successful": 100,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 2080.9,
+        "latency_ms": {
+          "avg": 8.17,
+          "median": 7.898,
+          "p90": 12.864,
+          "p95": 13.716,
+          "p99": 15.672,
+          "min": 2.349,
+          "max": 17.492
+        }
+      },
+      {
+        "concurrency": 20,
+        "endpoint": "API Readiness",
+        "total_requests": 100,
+        "successful": 100,
+        "errors": 0,
+        "error_rate_pct": 0.0,
+        "rps": 1066.2,
+        "latency_ms": {
+          "avg": 16.972,
+          "median": 14.88,
+          "p90": 28.942,
+          "p95": 29.66,
+          "p99": 31.576,
+          "min": 9.147,
+          "max": 33.862
+        }
+      }
+    ],
+    "frontend_bundle_audit": {
+      "total_size_mb": 5.55,
+      "total_assets_count": 58,
+      "chunks": [
+        {
+          "file": "elk-XV6XMXQE-RYebCXzO.js",
+          "size_kb": 1478.14,
+          "type": "js"
+        },
+        {
+          "file": "index-7wlAPbcn.js",
+          "size_kb": 1183.99,
+          "type": "js"
+        },
+        {
+          "file": "cynefin-EF2NZ3EQ-9HXHPgXz.js",
+          "size_kb": 641.96,
+          "type": "js"
+        },
+        {
+          "file": "cytoscape.esm-Di_ihNId.js",
+          "size_kb": 440.56,
+          "type": "js"
+        },
+        {
+          "file": "katex-RYEII7GN.js",
+          "size_kb": 255.63,
+          "type": "js"
+        },
+        {
+          "file": "usecaseDiagram-AFA6YXN4-Wm72e8BS.js",
+          "size_kb": 186.13,
+          "type": "js"
+        },
+        {
+          "file": "architectureDiagram-YGSQEFNW-Cpxt8xpE.js",
+          "size_kb": 148.21,
+          "type": "js"
+        },
+        {
+          "file": "swimlanes-UMQ2AFYF-ja6PACX5.js",
+          "size_kb": 122.09,
+          "type": "js"
+        },
+        {
+          "file": "sequenceDiagram-5NDRBG5M-DjHnZJsk.js",
+          "size_kb": 116.56,
+          "type": "js"
+        },
+        {
+          "file": "diagram-3B7GL73J-DIKgiLqd.js",
+          "size_kb": 80.19,
+          "type": "js"
+        },
+        {
+          "file": "cose-bilkent-JH36ORCC-CgL_Qhex.js",
+          "size_kb": 79.6,
+          "type": "js"
+        },
+        {
+          "file": "c4Diagram-KJ2TOQU5-BBmJW2ai.js",
+          "size_kb": 64.39,
+          "type": "js"
+        },
+        {
+          "file": "flowDiagram-MALGAFMO-DYq30lx9.js",
+          "size_kb": 64.34,
+          "type": "js"
+        },
+        {
+          "file": "ganttDiagram-23REXITY-CYpEdwoL.js",
+          "size_kb": 51.62,
+          "type": "js"
+        },
+        {
+          "file": "classDiagram-v2-L25IHNXF-BWOrb-vw.js",
+          "size_kb": 48.78,
+          "type": "js"
+        },
+        {
+          "file": "dagre-SPEB5RXH-DBn_jHZD.js",
+          "size_kb": 45.45,
+          "type": "js"
+        },
+        {
+          "file": "blockDiagram-APKKGZFW-BzOrnQWP.js",
+          "size_kb": 43.03,
+          "type": "js"
+        },
+        {
+          "file": "xychartDiagram-GGNKY7IX-Waj-Hlwu.js",
+          "size_kb": 42.55,
+          "type": "js"
+        },
+        {
+          "file": "vennDiagram-NNMJR3RB-D08GZ3a6.js",
+          "size_kb": 41.36,
+          "type": "js"
+        },
+        {
+          "file": "stateDiagram-v2-FJ4FJNEA-D2F7LzXE.js",
+          "size_kb": 41.31,
+          "type": "js"
+        },
+        {
+          "file": "d3-scale-DlYbYB9H.js",
+          "size_kb": 40.36,
+          "type": "js"
+        },
+        {
+          "file": "sankeyDiagram-WGJFYUXA-BkFqGdCI.js",
+          "size_kb": 39.13,
+          "type": "js"
+        },
+        {
+          "file": "index-H1LdweWr.css",
+          "size_kb": 38.0,
+          "type": "css"
+        },
+        {
+          "file": "quadrantDiagram-XTYBLID2-zIEw1EkA.js",
+          "size_kb": 33.59,
+          "type": "js"
+        },
+        {
+          "file": "timeline-definition-SEUHKTQE-Dv76z-Bw.js",
+          "size_kb": 30.6,
+          "type": "js"
+        },
+        {
+          "file": "requirementDiagram-Y7LWUY3S-Du2XSZTP.js",
+          "size_kb": 30.46,
+          "type": "js"
+        },
+        {
+          "file": "erDiagram-EYBAPDEH-ePTw_6wV.js",
+          "size_kb": 30.04,
+          "type": "js"
+        },
+        {
+          "file": "gitGraphDiagram-STJD7YCW-D4Y0632K.js",
+          "size_kb": 29.2,
+          "type": "js"
+        },
+        {
+          "file": "wardleyDiagram-S7YFUSEH-21n9F4mi.js",
+          "size_kb": 25.45,
+          "type": "js"
+        },
+        {
+          "file": "graph-DGbsTEsI.js",
+          "size_kb": 23.35,
+          "type": "js"
+        },
+        {
+          "file": "journeyDiagram-OPLOXDXO-M6u2nhd4.js",
+          "size_kb": 22.97,
+          "type": "js"
+        },
+        {
+          "file": "mindmap-definition-I2QAS2VK--j7Q4Y2g.js",
+          "size_kb": 22.36,
+          "type": "js"
+        },
+        {
+          "file": "kanban-definition-BZKZHSQY-BKGvXjqO.js",
+          "size_kb": 20.18,
+          "type": "js"
+        },
+        {
+          "file": "ishikawaDiagram-M35NCXHK-CuoO2hW1.js",
+          "size_kb": 17.12,
+          "type": "js"
+        },
+        {
+          "file": "diagram-LA4NIPWU-DkUEwNCq.js",
+          "size_kb": 16.0,
+          "type": "js"
+        },
+        {
+          "file": "chunk-OY52VR5R-B4PXdIgG.js",
+          "size_kb": 15.37,
+          "type": "js"
+        },
+        {
+          "file": "diagram-MHCOC4E2-xAUGehE6.js",
+          "size_kb": 10.83,
+          "type": "js"
+        },
+        {
+          "file": "chunk-KQLB2F66-CZbv2F-F.js",
+          "size_kb": 10.41,
+          "type": "js"
+        },
+        {
+          "file": "cynefinDiagram-L36ESFBY-YrB0YgoN.js",
+          "size_kb": 9.83,
+          "type": "js"
+        },
+        {
+          "file": "diagram-XPFHEONP-pmrR2l_A.js",
+          "size_kb": 8.13,
+          "type": "js"
+        },
+        {
+          "file": "diagram-L3MUGCDN-C4Lfh2hv.js",
+          "size_kb": 6.05,
+          "type": "js"
+        },
+        {
+          "file": "chunk-KS47KZWR-Dj5EI20o.js",
+          "size_kb": 5.48,
+          "type": "js"
+        },
+        {
+          "file": "bpmnIcons-APHXDYXF-ByGoYv9M.js",
+          "size_kb": 5.09,
+          "type": "js"
+        },
+        {
+          "file": "pieDiagram-J4AKIIQI-DcmD0WTq.js",
+          "size_kb": 4.99,
+          "type": "js"
+        },
+        {
+          "file": "diagram-DNEMPZML-DBbKnpT9.js",
+          "size_kb": 4.18,
+          "type": "js"
+        },
+        {
+          "file": "ebnfDiagram-UZSYDL2S-DvXzbX8I.js",
+          "size_kb": 1.92,
+          "type": "js"
+        },
+        {
+          "file": "pegDiagram-FD4XPPHP-CsFD_roX.js",
+          "size_kb": 1.88,
+          "type": "js"
+        },
+        {
+          "file": "chunk-HFQBQIA3-BOkd1FhN.js",
+          "size_kb": 1.81,
+          "type": "js"
+        },
+        {
+          "file": "abnfDiagram-S7VZAUFO-BkJIDWfX.js",
+          "size_kb": 1.73,
+          "type": "js"
+        },
+        {
+          "file": "railroadDiagram-MRQ6NCDL-DaX1ZufU.js",
+          "size_kb": 1.53,
+          "type": "js"
+        },
+        {
+          "file": "sizeCapture-INFHLROL-BC-NDQAQ.js",
+          "size_kb": 0.94,
+          "type": "js"
+        },
+        {
+          "file": "infoDiagram-KBXO4MBG-DKaznUTW.js",
+          "size_kb": 0.54,
+          "type": "js"
+        },
+        {
+          "file": "chunk-TU62E6Q5-YUDiuVPw.js",
+          "size_kb": 0.51,
+          "type": "js"
+        },
+        {
+          "file": "swimlanesDiagram-OMPLPG4O-BJqyXP2i.js",
+          "size_kb": 0.47,
+          "type": "js"
+        },
+        {
+          "file": "chunk-5VM5RSS4-CO27oscW.js",
+          "size_kb": 0.35,
+          "type": "js"
+        },
+        {
+          "file": "chunk-JWPE2WC7-kIv_6v8p.js",
+          "size_kb": 0.28,
+          "type": "js"
+        },
+        {
+          "file": "chunk-XXDRQBXY-WOIiM9A6.js",
+          "size_kb": 0.22,
+          "type": "js"
+        },
+        {
+          "file": "chunk-2Q5K7J3B-DyndnaWQ.js",
+          "size_kb": 0.18,
+          "type": "js"
+        }
+      ]
+    }
+  }
+}

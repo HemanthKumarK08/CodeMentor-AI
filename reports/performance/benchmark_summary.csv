@@ -1,0 +1,43 @@
+Benchmark Domain,Item / Stage / Concurrency,Dataset / Size,Avg Latency (ms),p50 (ms),p95 (ms),p99 (ms),Throughput
+ZIP Ingestion,Small,15 files (3.62 KB),3.988,3.788,4.86,4.86,0.54 MB RAM
+ZIP Ingestion,Medium,60 files (18.07 KB),12.283,12.165,13.266,13.266,0.05 MB RAM
+ZIP Ingestion,Large,250 files (96.13 KB),46.452,46.176,48.222,48.222,0.09 MB RAM
+ZIP Ingestion,Stress,550 files (264.45 KB),98.805,99.144,100.659,100.659,0.14 MB RAM
+AST Parsing,python,Small (~50 lines),0.146,0.143,0.179,0.18,6849.3 files/s
+AST Parsing,python,Medium (~250 lines),0.686,0.686,0.704,0.709,1457.7 files/s
+AST Parsing,python,Large (~1000 lines),2.721,2.693,2.847,3.019,367.5 files/s
+AST Parsing,javascript,Small (~50 lines),0.107,0.102,0.106,0.219,9345.8 files/s
+AST Parsing,javascript,Medium (~250 lines),0.497,0.491,0.55,0.563,2012.1 files/s
+AST Parsing,javascript,Large (~1000 lines),1.981,1.957,2.034,2.237,504.8 files/s
+AST Parsing,typescript,Small (~50 lines),0.142,0.131,0.195,0.284,7042.3 files/s
+AST Parsing,typescript,Medium (~250 lines),0.651,0.64,0.712,0.713,1536.1 files/s
+AST Parsing,typescript,Large (~1000 lines),2.666,2.587,3.19,3.347,375.1 files/s
+AST Parsing,java,Small (~50 lines),0.166,0.158,0.219,0.257,6024.1 files/s
+AST Parsing,java,Medium (~250 lines),0.815,0.803,0.829,1.003,1227.0 files/s
+AST Parsing,java,Large (~1000 lines),3.238,3.184,3.38,3.388,308.8 files/s
+AST Parsing,sql,Small (~50 lines),0.101,0.095,0.1,0.197,9901.0 files/s
+AST Parsing,sql,Medium (~250 lines),0.47,0.467,0.484,0.486,2127.7 files/s
+AST Parsing,sql,Large (~1000 lines),1.92,1.907,2.001,2.02,520.8 files/s
+Embeddings,Batch 1,1 chunks,4.443,4.682,5.011,5.011,225.1 chunks/s
+Embeddings,Batch 8,8 chunks,8.522,7.862,13.931,13.931,938.7 chunks/s
+Embeddings,Batch 16,16 chunks,12.875,12.621,17.005,17.005,1242.7 chunks/s
+Embeddings,Batch 32,32 chunks,20.978,20.591,25.568,25.568,1525.4 chunks/s
+Embeddings,Batch 64,64 chunks,40.117,40.087,41.301,41.301,1595.3 chunks/s
+ChromaDB,Corpus 50,Top-5,0.62,0.532,0.599,3.051,1612.9 QPS
+ChromaDB,Corpus 50,Top-10,0.859,0.549,1.992,6.471,1164.1 QPS
+ChromaDB,Corpus 200,Top-5,0.523,0.512,0.585,0.737,1912.0 QPS
+ChromaDB,Corpus 200,Top-10,0.606,0.601,0.649,0.702,1650.2 QPS
+ChromaDB,Corpus 500,Top-5,0.559,0.538,0.658,0.945,1788.9 QPS
+ChromaDB,Corpus 500,Top-10,0.623,0.62,0.65,0.708,1605.1 QPS
+API Concurrency,Root Health,C=1,1.317,0.944,1.562,7.375,735.2 RPS
+API Concurrency,API Liveness,C=1,0.867,0.853,0.907,1.156,1121.0 RPS
+API Concurrency,API Readiness,C=1,1.489,1.331,2.293,2.957,660.4 RPS
+API Concurrency,Root Health,C=5,2.669,2.804,3.48,3.687,1657.3 RPS
+API Concurrency,API Liveness,C=5,2.588,2.555,3.743,3.79,1716.4 RPS
+API Concurrency,API Readiness,C=5,5.764,3.128,34.687,34.83,694.6 RPS
+API Concurrency,Root Health,C=10,4.253,4.274,6.173,7.508,1995.4 RPS
+API Concurrency,API Liveness,C=10,4.638,4.89,6.468,7.148,1888.7 RPS
+API Concurrency,API Readiness,C=10,7.652,6.514,19.88,21.759,1197.5 RPS
+API Concurrency,Root Health,C=20,7.067,6.749,10.444,12.41,2250.7 RPS
+API Concurrency,API Liveness,C=20,8.17,7.898,13.716,15.672,2080.9 RPS
+API Concurrency,API Readiness,C=20,16.972,14.88,29.66,31.576,1066.2 RPS

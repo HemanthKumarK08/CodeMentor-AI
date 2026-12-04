@@ -1,0 +1,157 @@
+{
+  "timestamp": "2026-11-19T14:14:18.973Z",
+  "totalTests": 17,
+  "passed": 17,
+  "failed": 0,
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Entity)",
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "failedRequests": [],
+  "tests": [
+    {
+      "id": "UAT-AUTH-01",
+      "name": "Invalid Login Rejection",
+      "status": "PASS",
+      "durationMs": 2033,
+      "details": "Rejects wrong password and stays on login",
+      "screenshot": "uat_01_invalid_login.png"
+    },
+    {
+      "id": "UAT-AUTH-02",
+      "name": "Register Validation (Weak/Mismatch)",
+      "status": "PASS",
+      "durationMs": 1490,
+      "details": "Blocks weak password client-side",
+      "screenshot": "uat_02_register_validation.png"
+    },
+    {
+      "id": "UAT-AUTH-03",
+      "name": "Valid User Authentication",
+      "status": "PASS",
+      "durationMs": 1310,
+      "details": "Redirects to /dashboard upon successful login",
+      "screenshot": "uat_03_valid_login.png"
+    },
+    {
+      "id": "UAT-DASH-01",
+      "name": "Dashboard Repository Census",
+      "status": "PASS",
+      "durationMs": 1337,
+      "details": "Displays verified Java Project repository card",
+      "screenshot": "uat_04_dashboard_census.png"
+    },
+    {
+      "id": "UAT-DASH-02",
+      "name": "TopBar Project Switcher Dropdown",
+      "status": "PASS",
+      "durationMs": 525,
+      "details": "Opens repository combobox menu with checkmark",
+      "screenshot": "uat_05_topbar_switcher.png"
+    },
+    {
+      "id": "UAT-FILE-01",
+      "name": "Repository File Tree Explorer",
+      "status": "PASS",
+      "durationMs": 2445,
+      "details": "Renders hierarchical source code tree",
+      "screenshot": "uat_06_file_tree_explorer.png"
+    },
+    {
+      "id": "UAT-FILE-02",
+      "name": "Monaco Code Viewer Inspection",
+      "status": "PASS",
+      "durationMs": 625,
+      "details": "Displays syntax-highlighted editor view",
+      "screenshot": "uat_07_monaco_viewer.png"
+    },
+    {
+      "id": "UAT-SYMB-01",
+      "name": "AST Symbol Explorer & Filter",
+      "status": "PASS",
+      "durationMs": 626,
+      "details": "Switches to symbol view with AST definitions",
+      "screenshot": "uat_08_ast_symbol_explorer.png"
+    },
+    {
+      "id": "UAT-CHAT-01",
+      "name": "Grounded AI Chat with Citations",
+      "status": "PASS",
+      "durationMs": 2648,
+      "details": "Processes codebase query and returns citations",
+      "screenshot": "uat_09_rag_chat_citation.png"
+    },
+    {
+      "id": "UAT-ARCH-01",
+      "name": "Architecture Visualizer View",
+      "status": "PASS",
+      "durationMs": 2127,
+      "details": "Renders architecture views and dependency metrics",
+      "screenshot": "uat_10_architecture_visualizer.png"
+    },
+    {
+      "id": "UAT-DEBUG-01",
+      "name": "AI Debugger Diagnostic Workspace",
+      "status": "PASS",
+      "durationMs": 2508,
+      "details": "Renders stacktrace parser and root cause view",
+      "screenshot": "uat_11_ai_debugger.png"
+    },
+    {
+      "id": "UAT-DOC-01",
+      "name": "Documentation Generator Workspace",
+      "status": "PASS",
+      "durationMs": 1714,
+      "details": "Renders doc types and split markdown viewer",
+      "screenshot": "uat_12_documentation_generator.png"
+    },
+    {
+      "id": "UAT-TEST-01",
+      "name": "Test Generator & Safe-Disabled Mode",
+      "status": "PASS",
+      "durationMs": 1669,
+      "details": "Displays test framework and Safe-Disabled execution banner",
+      "screenshot": "uat_13_test_generator.png"
+    },
+    {
+      "id": "UAT-IMPORT-01",
+      "name": "Import Repository Workspace",
+      "status": "PASS",
+      "durationMs": 1269,
+      "details": "Renders ZIP upload dropzone and GitHub clone tab",
+      "screenshot": "uat_14_import_repository.png"
+    },
+    {
+      "id": "UAT-IMPORT-02",
+      "name": "GitHub SSRF URL Rejection",
+      "status": "PASS",
+      "durationMs": 977,
+      "details": "Blocks non-HTTPS / loopback SSRF repository URLs",
+      "screenshot": "uat_15_ssrf_url_rejection.png"
+    },
+    {
+      "id": "UAT-LOGOUT-01",
+      "name": "User Logout Flow",
+      "status": "PASS",
+      "durationMs": 889,
+      "details": "Terminates session and redirects to /login",
+      "screenshot": "uat_16_logout.png"
+    },
+    {
+      "id": "UAT-AUTH-04",
+      "name": "Protected Route Guard",
+      "status": "PASS",
+      "durationMs": 1419,
+      "details": "Redirects unauthenticated request to /login",
+      "screenshot": "uat_17_protected_route.png"
+    }
+  ]
+}

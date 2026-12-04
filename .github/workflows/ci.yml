@@ -1,0 +1,111 @@
+name: CodeMentor AI — Enterprise CI Quality Gates
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  backend-quality-gate:
+    name: Backend Test Suite & Migrations
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: testpassword123
+          MYSQL_DATABASE: codementor_ai
+        ports:
+          - 3306:3306
+        options: --health-cmd="mysqladmin ping" --health-interval=10s --health-timeout=5s --health-retries=5
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Install Backend Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+
+      - name: Verify Database Migrations (Alembic)
+        env:
+          DATABASE_URL: mysql+pymysql://root:testpassword123@127.0.0.1:3306/codementor_ai
+        run: |
+          cd backend
+          alembic heads
+
+      - name: Execute Pytest Suite
+        env:
+          DATABASE_URL: mysql+pymysql://root:testpassword123@127.0.0.1:3306/codementor_ai
+          JWT_SECRET: dev_secret_codementor_ai_super_secure_jwt_key_2026_mca_project_key_min32chars
+          ENVIRONMENT: test
+          COOKIE_SECURE: "False"
+        run: |
+          cd backend
+          pytest -v
+
+  frontend-quality-gate:
+    name: Frontend Vitest & Production Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install Frontend Dependencies
+        run: |
+          cd frontend
+          npm ci
+
+      - name: Execute Vitest Component Suite
+        run: |
+          cd frontend
+          npm test -- --run
+
+      - name: Verify Production Bundle Compilation
+        run: |
+          cd frontend
+          npm run build
+
+  security-audit:
+    name: Dependency & Vulnerability Audit
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11 & Node.js 20
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Audit Backend Dependencies (pip check)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r backend/requirements.txt
+          pip check
+
+      - name: Audit Frontend Dependencies (npm audit)
+        run: |
+          cd frontend
+          npm audit --audit-level=high
